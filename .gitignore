@@ -1,0 +1,21 @@
+T*/
+!/tests/
+/output/
+__pycache__/
+mind*/
+OASIS*/
+LPBA*/
+IXI_o*/
+*.npz
+*.npy
+*.mat
+*.h5
+*.gz
+*.ipynb
+*.zip
+
+# Local data
+*.pkl
+!/IXI_demo/subject_13.pkl
+!/IXI_demo/subject_135.pkl
+*.nii
