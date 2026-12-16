@@ -1,8 +1,6 @@
-# DisIR
+# DisIR (ACCV 2026)
 
 **Distance Consistency Regularization towards Diffeomorphic Image Registration**
-
-Accepted at **[ACCV 2026](https://accv2026.org/conference-program/)** · Poster P2-19
 
 Zhicheng Wang, Hongkang Song, Liang Xu, Xin Jin, Wenjun Zeng, Chen Xu, Yu Xin, Bo Yang
 
